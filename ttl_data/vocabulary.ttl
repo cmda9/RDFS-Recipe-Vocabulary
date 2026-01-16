@@ -1,0 +1,101 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <http://schema.org/> .
+@prefix ex: <http://example.org/recipes#> .
+
+# Classes
+ex:Recipe a rdfs:Class ;
+    rdfs:subClassOf schema:Recipe ;
+    rdfs:label "Recipe" ;
+    rdfs:comment "A cooking recipe, extending schema.org/Recipe." .
+
+ex:Ingredient a rdfs:Class ;
+    rdfs:label "Ingredient" ;
+    rdfs:comment "A food item used in a recipe." .
+
+ex:IngredientCategory a rdfs:Class ;
+    rdfs:label "Ingredient Category" ;
+    rdfs:comment "A broad category of food (e.g., Grains, Meat)." .
+
+ex:IngredientSubCategory a rdfs:Class ;
+    rdfs:subClassOf ex:IngredientCategory ;
+    rdfs:label "Ingredient Subcategory" ;
+    rdfs:comment "A specific sub-classification of food." .
+
+ex:Cuisine a rdfs:Class ;
+    rdfs:label "Cuisine" ;
+    rdfs:comment "The culinary style or origin of a dish (e.g., Italian, Mexican)." .
+
+ex:AllergenType a rdfs:Class ;
+    rdfs:label "Allergen Type" ;
+    rdfs:comment "A type of allergen (e.g., Gluten, Dairy)." .
+
+ex:IngredientUsage a rdfs:Class ;
+    rdfs:label "Ingredient Usage" ;
+    rdfs:comment "The use of a specific ingredient in a recipe with a specific quantity." .
+
+# Properties
+ex:hasIngredient a rdf:Property ;
+    rdfs:subPropertyOf schema:recipeIngredient ;
+    rdfs:label "has ingredient" ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range ex:Ingredient .
+
+ex:hasIngredientUsage a rdf:Property ;
+    rdfs:label "has ingredient usage" ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range ex:IngredientUsage .
+
+ex:usageIngredient a rdf:Property ;
+    rdfs:label "usage ingredient" ;
+    rdfs:domain ex:IngredientUsage ;
+    rdfs:range ex:Ingredient .
+
+ex:usageQuantity a rdf:Property ;
+    rdfs:label "usage quantity" ;
+    rdfs:domain ex:IngredientUsage ;
+    rdfs:range xsd:string .
+
+ex:belongsToCategory a rdf:Property ;
+    rdfs:label "belongs to category" ;
+    rdfs:domain ex:Ingredient ;
+    rdfs:range ex:IngredientCategory .
+
+ex:belongsToSubCategory a rdf:Property ;
+    rdfs:label "belongs to subcategory" ;
+    rdfs:domain ex:Ingredient ;
+    rdfs:range ex:IngredientSubCategory .
+
+ex:subCategoryOf a rdf:Property ;
+    rdfs:label "is subcategory of" ;
+    rdfs:domain ex:IngredientSubCategory ;
+    rdfs:range ex:IngredientCategory .
+
+ex:hasAllergen a rdf:Property ;
+    rdfs:label "has allergen" ;
+    rdfs:domain ex:Ingredient ;
+    rdfs:range ex:AllergenType .
+
+ex:containsAllergen a rdf:Property ;
+    rdfs:label "contains allergen" ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range ex:AllergenType ;
+    rdfs:comment "Inferred property: a recipe contains an allergen if any of its ingredients has that allergen." .
+
+schema:recipeCuisine a rdf:Property ;
+    rdfs:label "recipe cuisine" ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range ex:Cuisine .
+
+schema:recipeCategory a rdf:Property ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range xsd:string .
+
+schema:name a rdf:Property ;
+    rdfs:label "name" ;
+    rdfs:comment "The name of an item." .
+
+schema:recipeInstructions a rdf:Property ;
+    rdfs:domain ex:Recipe ;
+    rdfs:range xsd:string .

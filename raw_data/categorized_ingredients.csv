@@ -1,0 +1,516 @@
+ingredient,category,subcategory
+bulgur wheat,"Grains, Pasta & Bakery",Rice & Whole Grains
+lamb mince,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+cumin,"Herbs, Spices & Seasonings",Dried Spices & Powders
+coriander,"Herbs, Spices & Seasonings",Dried Spices & Powders
+paprika,"Herbs, Spices & Seasonings",Dried Spices & Powders
+garlic,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+olive oil,"Condiments, Oils & Sauces",Cooking Oils
+bun,"Grains, Pasta & Bakery",Bread & Wraps
+cucumber,Fresh Produce,Vegetables (Fruit-bearing & Other)
+greek yogurt,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+mint,"Herbs, Spices & Seasonings",Fresh Herbs
+almonds,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+sugar,Pantry Staples & Baking,Sugars & Sweeteners
+ground cinnamon,"Herbs, Spices & Seasonings",Dried Spices & Powders
+egg,"Dairy, Eggs & Refrigerated",Eggs
+orange blossom water,Pantry Staples & Baking,Baking Aids & Extracts
+all purpose flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+unsalted butter,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+salt,"Herbs, Spices & Seasonings",Salts & Peppers
+vegetable oil,"Condiments, Oils & Sauces",Cooking Oils
+pistachio,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+pork chops,"Meat, Poultry & Seafood",Pork
+flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+eggs,"Dairy, Eggs & Refrigerated",Eggs
+breadcrumbs,"Grains, Pasta & Bakery",Bread & Wraps
+tomato ketchup,"Condiments, Oils & Sauces",Table Condiments & Spreads
+worcestershire sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+oyster sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+caster sugar,Pantry Staples & Baking,Sugars & Sweeteners
+cornstarch,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+butter,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+egg yolks,"Dairy, Eggs & Refrigerated",Eggs
+lemon zest,Fresh Produce,Fruit (Fresh & Citrus)
+dulce de leche,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+desiccated coconut,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+chicken thighs,"Meat, Poultry & Seafood",Poultry
+canola oil,"Condiments, Oils & Sauces",Cooking Oils
+onion,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+ground ginger,"Herbs, Spices & Seasonings",Dried Spices & Powders
+carrots,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+peas,Fresh Produce,Vegetables (Fruit-bearing & Other)
+jasmine rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+scallions,Fresh Produce,Vegetables (Leafy & Cruciferous)
+chinese five spice powder,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+soy sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+sesame seed oil,"Condiments, Oils & Sauces",Cooking Oils
+fish fillet,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+potatoes,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+leek,Fresh Produce,Vegetables (Leafy & Cruciferous)
+fish stock,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+milk,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+creme fraiche,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+shrimp,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+chives,"Herbs, Spices & Seasonings",Fresh Herbs
+baking powder,Pantry Staples & Baking,Baking Aids & Extracts
+oil,"Condiments, Oils & Sauces",Cooking Oils
+water,Beverages & Alcohol (Cooking),Non-Alcoholic Beverages
+brown sugar,Pantry Staples & Baking,Sugars & Sweeteners
+minced garlic,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+chicken breasts,"Meat, Poultry & Seafood",Poultry
+stir-fry vegetables,Fresh Produce,Vegetables (Fruit-bearing & Other)
+brown rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+sunflower oil,"Condiments, Oils & Sauces",Cooking Oils
+chickpeas,Pantry Staples & Baking,Legumes (Dried & Canned)
+ground cumin,"Herbs, Spices & Seasonings",Dried Spices & Powders
+ground coriander,"Herbs, Spices & Seasonings",Dried Spices & Powders
+parsley,"Herbs, Spices & Seasonings",Fresh Herbs
+sushi rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+rice wine,Beverages & Alcohol (Cooking),Cooking Alcohol
+mayonnaise,"Condiments, Oils & Sauces",Table Condiments & Spreads
+egg white,"Dairy, Eggs & Refrigerated",Eggs
+heavy cream,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+vanilla extract,Pantry Staples & Baking,Baking Aids & Extracts
+peaches,Fresh Produce,Fruit (Fresh & Citrus)
+peach juice,Beverages & Alcohol (Cooking),Non-Alcoholic Beverages
+yeast,Pantry Staples & Baking,Baking Aids & Extracts
+lemon,Fresh Produce,Fruit (Fresh & Citrus)
+cinnamon,"Herbs, Spices & Seasonings",Dried Spices & Powders
+chocolate chips,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+condensed milk,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+white chocolate chips,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+miniature marshmallows,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+fennel,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+double cream,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+parmesan cheese,"Dairy, Eggs & Refrigerated",Cheeses
+lamb,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+garlic bulb,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+garam masala,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+chilli sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+pita bread,"Grains, Pasta & Bakery",Bread & Wraps
+tomato,Fresh Produce,Vegetables (Fruit-bearing & Other)
+red cabbage,Fresh Produce,Vegetables (Leafy & Cruciferous)
+red onions,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+yogurt,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+bacon,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+garlic clove,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+maple syrup,Pantry Staples & Baking,Sugars & Sweeteners
+pepper,"Herbs, Spices & Seasonings",Salts & Peppers
+allspice,"Herbs, Spices & Seasonings",Dried Spices & Powders
+cornmeal,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+cheese,"Dairy, Eggs & Refrigerated",Cheeses
+red pepper,Fresh Produce,Vegetables (Fruit-bearing & Other)
+red chilli flakes,"Herbs, Spices & Seasonings",Dried Spices & Powders
+beef,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+red chilli,Fresh Produce,Vegetables (Fruit-bearing & Other)
+basil leaves,"Herbs, Spices & Seasonings",Fresh Herbs
+celery,Fresh Produce,Vegetables (Leafy & Cruciferous)
+bay leaves,"Herbs, Spices & Seasonings",Dried Spices & Powders
+thyme,"Herbs, Spices & Seasonings",Dried Spices & Powders
+tomato puree,"Condiments, Oils & Sauces",Sauces & Marinades
+beef stock cubes,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+feather blade beef,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+mature cheddar,"Dairy, Eggs & Refrigerated",Cheeses
+beer,Beverages & Alcohol (Cooking),Cooking Alcohol
+honey,Pantry Staples & Baking,Sugars & Sweeteners
+molasses,Pantry Staples & Baking,Sugars & Sweeteners
+caramelized sugar sauce,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+dried cranberries,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+raisins,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+dried cherries,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+french lentils,Pantry Staples & Baking,Legumes (Dried & Canned)
+bay leaf,"Herbs, Spices & Seasonings",Dried Spices & Powders
+rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+lime,Fresh Produce,Fruit (Fresh & Citrus)
+ground beef,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+brown rice noodle,"Grains, Pasta & Bakery",Pasta & Noodles
+rapeseed oil,"Condiments, Oils & Sauces",Cooking Oils
+fillet of steak,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+chinese cabbage,Fresh Produce,Vegetables (Leafy & Cruciferous)
+spring onions,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+rice vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+fish sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+tinned tomatos,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+kidney beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+black pepper,"Herbs, Spices & Seasonings",Salts & Peppers
+plain flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+coconut milk,"Dairy, Eggs & Refrigerated",Dairy Alternatives
+salt cod,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+callaloo,Fresh Produce,Vegetables (Leafy & Cruciferous)
+scotch bonnet,Fresh Produce,Vegetables (Fruit-bearing & Other)
+plum tomatoes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+puff pastry,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+braeburn apples,Fresh Produce,Fruit (Fresh & Citrus)
+cabbage,Fresh Produce,Vegetables (Leafy & Cruciferous)
+ground pork,"Meat, Poultry & Seafood",Pork
+unsweetened cocoa,Pantry Staples & Baking,Baking Aids & Extracts
+milk chocolate,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+orange,Fresh Produce,Fruit (Fresh & Citrus)
+small potatoes,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+salted butter,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+mushrooms,Fresh Produce,Vegetables (Fruit-bearing & Other)
+brown lentils,Pantry Staples & Baking,Legumes (Dried & Canned)
+kosher salt,"Herbs, Spices & Seasonings",Salts & Peppers
+dry white wine,Beverages & Alcohol (Cooking),Cooking Alcohol
+vegetable stock,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+rosemary,"Herbs, Spices & Seasonings",Fresh Herbs
+sage,"Herbs, Spices & Seasonings",Fresh Herbs
+saffron,"Herbs, Spices & Seasonings",Dried Spices & Powders
+extra virgin olive oil,"Condiments, Oils & Sauces",Cooking Oils
+stale bread,"Grains, Pasta & Bakery",Bread & Wraps
+dry sherry,Beverages & Alcohol (Cooking),Cooking Alcohol
+chicken stock,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+cinnamon stick,"Herbs, Spices & Seasonings",Dried Spices & Powders
+cloves,"Herbs, Spices & Seasonings",Dried Spices & Powders
+corn arepa filled with mozarella cheese,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+fried ripe bananas,Fresh Produce,Fruit (Fresh & Citrus)
+black beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+pico de gallo sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+shredded meat,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+chicken breast,"Meat, Poultry & Seafood",Poultry
+ginger,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+green chilli,Fresh Produce,Vegetables (Fruit-bearing & Other)
+sweet chilli sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+courgettes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+green pepper,Fresh Produce,Vegetables (Fruit-bearing & Other)
+aubergine,Fresh Produce,Vegetables (Fruit-bearing & Other)
+lamb shoulder,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+garlic sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+white wine,Beverages & Alcohol (Cooking),Cooking Alcohol
+harissa spice,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+chopped tomatoes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+basmati rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+spaghetti,"Grains, Pasta & Bakery",Pasta & Noodles
+pecorino,"Dairy, Eggs & Refrigerated",Cheeses
+casabe,"Grains, Pasta & Bakery",Bread & Wraps
+tomato sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+chorizo,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+turkey ham,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+sweetcorn,Fresh Produce,Vegetables (Fruit-bearing & Other)
+green olives,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+mozzarella,"Dairy, Eggs & Refrigerated",Cheeses
+full fat sour cream,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+lemon juice,"Condiments, Oils & Sauces",Vinegars & Acids
+white chocolate,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+unsalted pistachio,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+oreo cream biscuits,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+sevaiiya,"Grains, Pasta & Bakery",Pasta & Noodles
+ghee,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+dark chocolate,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+malai,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+fries,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+doner meat,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+hotsauce,"Condiments, Oils & Sauces",Table Condiments & Spreads
+lettuce,Fresh Produce,Vegetables (Leafy & Cruciferous)
+gouda cheese,"Dairy, Eggs & Refrigerated",Cheeses
+liquid cheese,"Dairy, Eggs & Refrigerated",Cheeses
+squid,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+cashew nuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+khus khus,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+cumin seeds,"Herbs, Spices & Seasonings",Dried Spices & Powders
+onions,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+ginger garlic paste,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+cilantro,"Herbs, Spices & Seasonings",Fresh Herbs
+full fat yogurt,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+cardamom,"Herbs, Spices & Seasonings",Dried Spices & Powders
+red chilli powder,"Herbs, Spices & Seasonings",Dried Spices & Powders
+biryani masala,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+granulated sugar,Pantry Staples & Baking,Sugars & Sweeteners
+shallots,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+smoked paprika,"Herbs, Spices & Seasonings",Dried Spices & Powders
+pork,"Meat, Poultry & Seafood",Pork
+clams,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+italian fennel sausages,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+fennel bulb,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+smoky paprika,"Herbs, Spices & Seasonings",Dried Spices & Powders
+fennel seeds,"Herbs, Spices & Seasonings",Dried Spices & Powders
+red wine,Beverages & Alcohol (Cooking),Cooking Alcohol
+pitted black olives,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+rigatoni,"Grains, Pasta & Bakery",Pasta & Noodles
+anchovy fillet,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+dark rum,Beverages & Alcohol (Cooking),Cooking Alcohol
+beef cutlet,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+walnuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+single cream,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+barramundi,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+chili powder,"Herbs, Spices & Seasonings",Dried Spices & Powders
+chicken,"Meat, Poultry & Seafood",Poultry
+tamarind pulp,Fresh Produce,Fruit (Fresh & Citrus)
+butternut squash,Fresh Produce,Vegetables (Fruit-bearing & Other)
+green beans,Fresh Produce,Vegetables (Fruit-bearing & Other)
+coriander leaves,"Herbs, Spices & Seasonings",Fresh Herbs
+banana,Fresh Produce,Fruit (Fresh & Citrus)
+cacao,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+avocado,Fresh Produce,Vegetables (Fruit-bearing & Other)
+vanilla,Pantry Staples & Baking,Baking Aids & Extracts
+sea salt,"Herbs, Spices & Seasonings",Salts & Peppers
+vanilla pod,Pantry Staples & Baking,Baking Aids & Extracts
+toor dal,Pantry Staples & Baking,Legumes (Dried & Canned)
+turmeric,"Herbs, Spices & Seasonings",Dried Spices & Powders
+mustard seeds,"Herbs, Spices & Seasonings",Dried Spices & Powders
+baguette,"Grains, Pasta & Bakery",Bread & Wraps
+chicken liver,"Meat, Poultry & Seafood",Poultry
+turkey,"Meat, Poultry & Seafood",Poultry
+golden caster sugar,Pantry Staples & Baking,Sugars & Sweeteners
+fine yellow cornmeal,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+ground nutmeg,"Herbs, Spices & Seasonings",Dried Spices & Powders
+ground allspice,"Herbs, Spices & Seasonings",Dried Spices & Powders
+sweetened condensed milk,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+tomatoes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+red wine vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+sour cream,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+corn tortillas,"Grains, Pasta & Bakery",Bread & Wraps
+onion salt,"Herbs, Spices & Seasonings",Salts & Peppers
+celery salt,"Herbs, Spices & Seasonings",Salts & Peppers
+garlic powder,"Herbs, Spices & Seasonings",Dried Spices & Powders
+oregano,"Herbs, Spices & Seasonings",Dried Spices & Powders
+basil,"Herbs, Spices & Seasonings",Dried Spices & Powders
+marjoram,"Herbs, Spices & Seasonings",Dried Spices & Powders
+thai red curry paste,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+self-raising flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+coco sugar,Pantry Staples & Baking,Sugars & Sweeteners
+flax eggs,"Dairy, Eggs & Refrigerated",Dairy Alternatives
+almond milk,"Dairy, Eggs & Refrigerated",Dairy Alternatives
+shelled hazelnuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+bread,"Grains, Pasta & Bakery",Bread & Wraps
+tiger prawns,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+egg plants,Fresh Produce,Vegetables (Fruit-bearing & Other)
+tahini,"Condiments, Oils & Sauces",Table Condiments & Spreads
+cayenne pepper,"Herbs, Spices & Seasonings",Dried Spices & Powders
+rocket,Fresh Produce,Vegetables (Leafy & Cruciferous)
+cherry tomatoes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+beetroot,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+caraway seed,"Herbs, Spices & Seasonings",Dried Spices & Powders
+graham cracker crumbs,"Grains, Pasta & Bakery",Bread & Wraps
+melted butter,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+cream of tartar,Pantry Staples & Baking,Baking Aids & Extracts
+cocoa powder,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+icing sugar,Pantry Staples & Baking,Sugars & Sweeteners
+yellow split peas,Pantry Staples & Baking,Legumes (Dried & Canned)
+turnips,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+hazlenuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+blackberries,Fresh Produce,Fruit (Fresh & Citrus)
+silken tofu,"Dairy, Eggs & Refrigerated",Dairy Alternatives
+chinese sesame sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+sesame seed,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+rice noodles,"Grains, Pasta & Bakery",Pasta & Noodles
+radish,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+peanuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+mincemeat,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+kale,Fresh Produce,Vegetables (Leafy & Cruciferous)
+sausages,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+nutmeg,"Herbs, Spices & Seasonings",Dried Spices & Powders
+broccoli,Fresh Produce,Vegetables (Leafy & Cruciferous)
+stilton cheese,"Dairy, Eggs & Refrigerated",Cheeses
+pork tenderloin,"Meat, Poultry & Seafood",Pork
+peanut butter,"Condiments, Oils & Sauces",Table Condiments & Spreads
+chopped onion,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+sauerkraut,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+cabbage leaves,Fresh Produce,Vegetables (Leafy & Cruciferous)
+cooked chestnut,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+cranberry,Fresh Produce,Fruit (Fresh & Citrus)
+balsamic vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+clear honey,Pantry Staples & Baking,Sugars & Sweeteners
+corn flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+whole milk,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+vine leaves,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+chopped parsley,"Herbs, Spices & Seasonings",Fresh Herbs
+clove,"Herbs, Spices & Seasonings",Dried Spices & Powders
+knafeh,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+yellow food colouring,Pantry Staples & Baking,Baking Aids & Extracts
+cream cheese,"Dairy, Eggs & Refrigerated",Cheeses
+rose water,Pantry Staples & Baking,Baking Aids & Extracts
+pine nuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+prunes,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+sweet smoked paprika,"Herbs, Spices & Seasonings",Dried Spices & Powders
+smoky aïoli,"Condiments, Oils & Sauces",Table Condiments & Spreads
+rice flour pancakes,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+mixed peppers,Fresh Produce,Vegetables (Fruit-bearing & Other)
+feta,"Dairy, Eggs & Refrigerated",Cheeses
+cider vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+wholegrain mustard,"Condiments, Oils & Sauces",Table Condiments & Spreads
+white cabbage,Fresh Produce,Vegetables (Leafy & Cruciferous)
+brandy,Beverages & Alcohol (Cooking),Cooking Alcohol
+almond extract,Pantry Staples & Baking,Baking Aids & Extracts
+buckwheat,"Grains, Pasta & Bakery",Rice & Whole Grains
+vegetable stock cube,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+white wine vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+vegetable shortening,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+saskatoon berries,Fresh Produce,Fruit (Fresh & Citrus)
+parmesan,"Dairy, Eggs & Refrigerated",Cheeses
+english mustard,"Condiments, Oils & Sauces",Table Condiments & Spreads
+gruyère,"Dairy, Eggs & Refrigerated",Cheeses
+goats cheese,"Dairy, Eggs & Refrigerated",Cheeses
+spinach,Fresh Produce,Vegetables (Leafy & Cruciferous)
+celeriac,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+prawns,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+roasted peanut,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+sherry vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+ginger paste,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+seasoned rice vinegar,"Condiments, Oils & Sauces",Vinegars & Acids
+vermicelli rice noodles,"Grains, Pasta & Bakery",Pasta & Noodles
+jalapeno,Fresh Produce,Vegetables (Fruit-bearing & Other)
+ham,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+napa cabbage,Fresh Produce,Vegetables (Leafy & Cruciferous)
+curry powder,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+cilantro leaves,"Herbs, Spices & Seasonings",Fresh Herbs
+dried oregano,"Herbs, Spices & Seasonings",Dried Spices & Powders
+lamb leg,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+apricot,Fresh Produce,Fruit (Fresh & Citrus)
+couscous,"Grains, Pasta & Bakery",Rice & Whole Grains
+beef brisket,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+buns,"Grains, Pasta & Bakery",Bread & Wraps
+sweet peppadew peppers,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+instant yeast,Pantry Staples & Baking,Baking Aids & Extracts
+dutch stroop,Pantry Staples & Baking,Sugars & Sweeteners
+beef stock,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+mustard,"Condiments, Oils & Sauces",Table Condiments & Spreads
+mussels,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+vermicelli pasta,"Grains, Pasta & Bakery",Pasta & Noodles
+monkfish,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+baby squid,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+dried shrimp,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+boiling water,Beverages & Alcohol (Cooking),Non-Alcoholic Beverages
+peanut oil,"Condiments, Oils & Sauces",Cooking Oils
+unflavoured gelatin,Pantry Staples & Baking,Baking Aids & Extracts
+passion fruit pulp,Fresh Produce,Fruit (Fresh & Citrus)
+gruyere,"Dairy, Eggs & Refrigerated",Cheeses
+salmon,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+haddock,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+smoked haddock,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+pinto beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+jersey royal potatoes,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+starch,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+beef shin,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+dill,"Herbs, Spices & Seasonings",Fresh Herbs
+crusty bread,"Grains, Pasta & Bakery",Bread & Wraps
+minced beef,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+lard,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+german sausages,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+peppercorns,"Herbs, Spices & Seasonings",Dried Spices & Powders
+juniper berries,"Herbs, Spices & Seasonings",Dried Spices & Powders
+allspice berries,"Herbs, Spices & Seasonings",Dried Spices & Powders
+muscovado sugar,Pantry Staples & Baking,Sugars & Sweeteners
+apricot jam,"Condiments, Oils & Sauces",Table Condiments & Spreads
+ground almonds,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+dried fruit,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+glace cherry,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+soda water,Beverages & Alcohol (Cooking),Non-Alcoholic Beverages
+purple sprouting broccoli,Fresh Produce,Vegetables (Leafy & Cruciferous)
+birds-eye chillies,Fresh Produce,Vegetables (Fruit-bearing & Other)
+beef tomatoes,Fresh Produce,Vegetables (Fruit-bearing & Other)
+wild garlic leaves,Fresh Produce,Vegetables (Leafy & Cruciferous)
+manchego,"Dairy, Eggs & Refrigerated",Cheeses
+jamón ibérico,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+butter beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+black treacle,Pantry Staples & Baking,Sugars & Sweeteners
+pumpkin,Fresh Produce,Vegetables (Fruit-bearing & Other)
+dried apricots,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+asparagus,Fresh Produce,Vegetables (Fruit-bearing & Other)
+streaky bacon,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+dijon mustard,"Condiments, Oils & Sauces",Table Condiments & Spreads
+demerara sugar,Pantry Staples & Baking,Sugars & Sweeteners
+ice cream,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+flat rice noodles,"Grains, Pasta & Bakery",Pasta & Noodles
+sirloin steak,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+beef flank steak,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+strawberries,Fresh Produce,Fruit (Fresh & Citrus)
+raspberries,Fresh Produce,Fruit (Fresh & Citrus)
+shortcrust pastry,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+mixed beef cuts,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+morcilla,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+sugar snap peas,Fresh Produce,Vegetables (Fruit-bearing & Other)
+hot smoked flaked salmon,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+pretzels,"Grains, Pasta & Bakery",Bread & Wraps
+ground nut oil,"Condiments, Oils & Sauces",Cooking Oils
+yellow pepper,Fresh Produce,Vegetables (Fruit-bearing & Other)
+ancho chillies,"Herbs, Spices & Seasonings",Dried Spices & Powders
+dark brown sugar,Pantry Staples & Baking,Sugars & Sweeteners
+borlotti beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+unsalted beef stock,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+shaoxing wine,Beverages & Alcohol (Cooking),Cooking Alcohol
+mung bean sprouts,Fresh Produce,Vegetables (Leafy & Cruciferous)
+pork belly slices,"Meat, Poultry & Seafood",Pork
+black pudding,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+bacon lardon,"Meat, Poultry & Seafood","Cured, Smoked & Processed Meats"
+chilli flakes,"Herbs, Spices & Seasonings",Dried Spices & Powders
+dried white beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+paella rice,"Grains, Pasta & Bakery",Rice & Whole Grains
+horseradish,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+white asparagus,Fresh Produce,Vegetables (Leafy & Cruciferous)
+rye bread,"Grains, Pasta & Bakery",Bread & Wraps
+västerbottensost cheese,"Dairy, Eggs & Refrigerated",Cheeses
+duck legs,"Meat, Poultry & Seafood",Poultry
+sweet sherry,Beverages & Alcohol (Cooking),Cooking Alcohol
+enchilada sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+shredded monterey jack cheese,"Dairy, Eggs & Refrigerated",Cheeses
+beef fillet,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+buttermilk,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+powdered sugar,Pantry Staples & Baking,Sugars & Sweeteners
+raspberry jam,"Condiments, Oils & Sauces",Table Condiments & Spreads
+goose fat,"Dairy, Eggs & Refrigerated",Refrigerated Fats
+haricot beans,Pantry Staples & Baking,Legumes (Dried & Canned)
+coconut cream,"Dairy, Eggs & Refrigerated",Dairy Alternatives
+raw frozen prawns,"Meat, Poultry & Seafood",Seafood (Fish & Shellfish)
+roasted vegetables,Fresh Produce,Vegetables (Fruit-bearing & Other)
+mixed grain,"Grains, Pasta & Bakery",Rice & Whole Grains
+linguine pasta,"Grains, Pasta & Bakery",Pasta & Noodles
+squash,Fresh Produce,Vegetables (Fruit-bearing & Other)
+red pepper flakes,"Herbs, Spices & Seasonings",Dried Spices & Powders
+bowtie pasta,"Grains, Pasta & Bakery",Pasta & Noodles
+oxtail,"Meat, Poultry & Seafood","Red Meat (Beef, Lamb & Game)"
+fresh thyme,"Herbs, Spices & Seasonings",Fresh Herbs
+broad beans,Fresh Produce,Vegetables (Fruit-bearing & Other)
+mascarpone,"Dairy, Eggs & Refrigerated",Cheeses
+meringue nests,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+turkish delight,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+chickpea flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+galangal paste,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+lemongrass stalks,"Herbs, Spices & Seasonings",Fresh Herbs
+lime leaves,"Herbs, Spices & Seasonings",Fresh Herbs
+oyster mushrooms,Fresh Produce,Vegetables (Fruit-bearing & Other)
+white bread mix,"Grains, Pasta & Bakery",Bread & Wraps
+new potatoes,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+romano pepper,Fresh Produce,Vegetables (Fruit-bearing & Other)
+red pepper paste,"Condiments, Oils & Sauces","Stocks, Pastes & Bases"
+pomegranate molasses,"Condiments, Oils & Sauces",Sauces & Marinades
+pul biber,"Herbs, Spices & Seasonings",Dried Spices & Powders
+sumac,"Herbs, Spices & Seasonings",Dried Spices & Powders
+dried mint,"Herbs, Spices & Seasonings",Dried Spices & Powders
+lentils,Pantry Staples & Baking,Legumes (Dried & Canned)
+peanut cookies,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+gelatine leafs,Pantry Staples & Baking,Baking Aids & Extracts
+ricotta,"Dairy, Eggs & Refrigerated",Cheeses
+golden syrup,Pantry Staples & Baking,Sugars & Sweeteners
+light brown soft sugar,Pantry Staples & Baking,Sugars & Sweeteners
+peanut brittle,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+sherry,Beverages & Alcohol (Cooking),Cooking Alcohol
+candied peel,Pantry Staples & Baking,Confectionery & Dessert Ingredients
+currants,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+pecan nuts,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+mixed spice,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+capers,"Condiments, Oils & Sauces","Pickles, Olives & Jarred Goods"
+high heat cooking oil,"Condiments, Oils & Sauces",Cooking Oils
+swede,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+cider,Beverages & Alcohol (Cooking),Cooking Alcohol
+natural yoghurt,"Dairy, Eggs & Refrigerated","Milk, Cream & Yogurt"
+almond flour,Pantry Staples & Baking,"Flours, Starches & Thickeners"
+egg roll wrappers,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+duck sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+plum sauce,"Condiments, Oils & Sauces",Sauces & Marinades
+pork back ribs,"Meat, Poultry & Seafood",Pork
+orange juice,Beverages & Alcohol (Cooking),Non-Alcoholic Beverages
+blueberries,Fresh Produce,Fruit (Fresh & Citrus)
+pitted dates,Pantry Staples & Baking,"Nuts, Seeds & Dried Fruit"
+oats,"Grains, Pasta & Bakery",Rice & Whole Grains
+filo pastry,"Grains, Pasta & Bakery",Prepared Doughs & Pastry
+sweet potatoes,Fresh Produce,"Vegetables (Bulbs, Roots & Tubers)"
+macaroni,"Grains, Pasta & Bakery",Pasta & Noodles
+fajita seasoning,"Herbs, Spices & Seasonings",Spice Blends & Rubs
+cheddar cheese,"Dairy, Eggs & Refrigerated",Cheeses
+jam,"Condiments, Oils & Sauces",Table Condiments & Spreads
+lemons,Fresh Produce,Fruit (Fresh & Citrus)
+chilli powder,"Herbs, Spices & Seasonings",Dried Spices & Powders
+whole black peppercorns,"Herbs, Spices & Seasonings",Salts & Peppers

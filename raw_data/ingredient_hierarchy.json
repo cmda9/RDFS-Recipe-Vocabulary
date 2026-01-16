@@ -1,0 +1,54 @@
+{
+    "Fresh Produce": [
+        "Vegetables (Bulbs, Roots & Tubers)",
+        "Vegetables (Leafy & Cruciferous)",
+        "Vegetables (Fruit-bearing & Other)",
+        "Fruit (Fresh & Citrus)"
+    ],
+    "Meat, Poultry & Seafood": [
+        "Red Meat (Beef, Lamb & Game)",
+        "Pork",
+        "Poultry",
+        "Seafood (Fish & Shellfish)",
+        "Cured, Smoked & Processed Meats"
+    ],
+    "Dairy, Eggs & Refrigerated": [
+        "Milk, Cream & Yogurt",
+        "Cheeses",
+        "Eggs",
+        "Dairy Alternatives",
+        "Refrigerated Fats"
+    ],
+    "Grains, Pasta & Bakery": [
+        "Rice & Whole Grains",
+        "Pasta & Noodles",
+        "Bread & Wraps",
+        "Prepared Doughs & Pastry"
+    ],
+    "Pantry Staples & Baking": [
+        "Flours, Starches & Thickeners",
+        "Sugars & Sweeteners",
+        "Nuts, Seeds & Dried Fruit",
+        "Baking Aids & Extracts",
+        "Confectionery & Dessert Ingredients",
+        "Legumes (Dried & Canned)"
+    ],
+    "Herbs, Spices & Seasonings": [
+        "Dried Spices & Powders",
+        "Fresh Herbs",
+        "Spice Blends & Rubs",
+        "Salts & Peppers"
+    ],
+    "Condiments, Oils & Sauces": [
+        "Cooking Oils",
+        "Vinegars & Acids",
+        "Sauces & Marinades",
+        "Table Condiments & Spreads",
+        "Stocks, Pastes & Bases",
+        "Pickles, Olives & Jarred Goods"
+    ],
+    "Beverages & Alcohol (Cooking)": [
+        "Cooking Alcohol",
+        "Non-Alcoholic Beverages"
+    ]
+}
